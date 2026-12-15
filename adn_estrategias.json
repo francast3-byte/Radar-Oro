@@ -1,0 +1,167 @@
+{
+  "version_genoma": 12,
+  "ultima_mutacion": "2026-12-09 16:05:15",
+  "estrategias": {
+    "FLUJO_INTRADIA_M5": {
+      "activa": true,
+      "score": 74.0,
+      "peso_riesgo": 0.65,
+      "rr_objetivo": 2.0,
+      "atr_sl_mult": 1.1,
+      "colchon_sl_extra": 5.0,
+      "nivel_exigencia": 3,
+      "wins": 1,
+      "losses": 4,
+      "pnl_acumulado": -104.94
+    },
+    "SWEEP_INST_M5": {
+      "activa": true,
+      "score": 98.0,
+      "peso_riesgo": 0.95,
+      "rr_objetivo": 3.0,
+      "atr_sl_mult": 1.3,
+      "colchon_sl_extra": 5.0,
+      "nivel_exigencia": 2,
+      "atr_dist_ema_min": 0.0,
+      "wins": 1,
+      "losses": 1,
+      "pnl_acumulado": -24.28
+    },
+    "MODO_REBOTE_EXTREMO": {
+      "activa": true,
+      "score": 104.0,
+      "peso_riesgo": 0.9,
+      "rr_objetivo": 1.5,
+      "atr_sl_mult": 1.3,
+      "colchon_sl_extra": 6.5,
+      "nivel_exigencia": 1,
+      "atr_dist_ema_min": 1.5,
+      "wins": 2,
+      "losses": 1,
+      "pnl_acumulado": 46.66
+    },
+    "PULLBACK_TENDENCIA": {
+      "activa": true,
+      "score": 92.0,
+      "peso_riesgo": 0.9,
+      "rr_objetivo": 3.0,
+      "atr_sl_mult": 1.2,
+      "colchon_sl_extra": 5.0,
+      "nivel_exigencia": 2,
+      "atr_dist_ema_max": 0.35,
+      "wins": 0,
+      "losses": 1,
+      "pnl_acumulado": -21.86
+    },
+    "ZONA_INTERES_CLAUDE": {
+      "activa": true,
+      "score": 110.0,
+      "peso_riesgo": 1.0,
+      "rr_objetivo": 3.0,
+      "atr_sl_mult": 1.2,
+      "colchon_sl_extra": 5.0,
+      "nivel_exigencia": 1,
+      "wins": 0,
+      "losses": 0,
+      "pnl_acumulado": 0.0
+    }
+  },
+  "filtros_aprendidos": {
+    "horas_bloqueadas": [
+      11
+    ],
+    "spread_maximo_puntos": 55,
+    "sesgos_h1_prohibidos_por_setup": {}
+  },
+  "historial_mutaciones": [
+    {
+      "fecha": "2026-12-07 11:51:26",
+      "ticket": 151777674,
+      "resultado": "WIN",
+      "cambios": [
+        "Optimizacion WIN MODO_REBOTE_EXTREMO: score=106.0, exigencia=N1, colchon=$5.0"
+      ]
+    },
+    {
+      "fecha": "2026-12-07 11:53:26",
+      "ticket": 190315895,
+      "resultado": "WIN",
+      "cambios": [
+        "Optimizacion WIN MODO_REBOTE_EXTREMO: score=112.0, exigencia=N1, colchon=$5.0"
+      ]
+    },
+    {
+      "fecha": "2026-12-07 15:33:51",
+      "ticket": 190477731,
+      "resultado": "LOSS",
+      "cambios": [
+        "Auto-correccion Filtro en FLUJO_INTRADIA_M5: exigencia sube a Nivel 2 (peso=0.8x)"
+      ]
+    },
+    {
+      "fecha": "2026-12-07 17:00:02",
+      "ticket": 151896668,
+      "resultado": "LOSS",
+      "cambios": [
+        "Auto-correccion Filtro en FLUJO_INTRADIA_M5: exigencia sube a Nivel 3 (peso=0.7x)",
+        "Hora toxica bloqueada: 11:00 PUQ"
+      ]
+    },
+    {
+      "fecha": "2026-12-07 17:12:24",
+      "ticket": 190503195,
+      "resultado": "WIN",
+      "cambios": [
+        "Optimizacion WIN SWEEP_INST_M5: score=106.0, exigencia=N1, colchon=$5.0"
+      ]
+    },
+    {
+      "fecha": "2026-12-08 10:28:12",
+      "ticket": 152396656,
+      "resultado": "LOSS",
+      "cambios": [
+        "Auto-correccion Filtro en PULLBACK_TENDENCIA: exigencia sube a Nivel 2 (peso=0.9x)"
+      ]
+    },
+    {
+      "fecha": "2026-12-08 10:29:38",
+      "ticket": 190702770,
+      "resultado": "LOSS",
+      "cambios": [
+        "Auto-correccion Filtro en FLUJO_INTRADIA_M5: exigencia sube a Nivel 3 (peso=0.65x)"
+      ]
+    },
+    {
+      "fecha": "2026-12-08 17:00:03",
+      "ticket": 152767773,
+      "resultado": "WIN",
+      "cambios": [
+        "Optimizacion WIN FLUJO_INTRADIA_M5: score=82.0, exigencia=N3, colchon=$5.0"
+      ]
+    },
+    {
+      "fecha": "2026-12-09 11:32:34",
+      "ticket": 153203419,
+      "resultado": "LOSS",
+      "cambios": [
+        "Auto-correccion Filtro en FLUJO_INTRADIA_M5: exigencia sube a Nivel 3 (peso=0.65x)"
+      ]
+    },
+    {
+      "fecha": "2026-12-09 16:00:06",
+      "ticket": 153458789,
+      "resultado": "LOSS",
+      "cambios": [
+        "Auto-correccion Filtro en SWEEP_INST_M5: exigencia sube a Nivel 2 (peso=0.95x)"
+      ]
+    },
+    {
+      "fecha": "2026-12-09 16:05:15",
+      "ticket": 601543484,
+      "resultado": "LOSS",
+      "cambios": [
+        "Auto-correccion Mecha en MODO_REBOTE_EXTREMO: colchon SL -> +$6.5, atr_mult -> 1.3"
+      ]
+    }
+  ]
+}
