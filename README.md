@@ -1,9 +1,9 @@
 # Radar-Oro (TradingBot V2)
 
-![Python](https://shields.ioPython-3.10%2B-3776AB?logo=python&logoColor=white)
-![MetaTrader 5](https://shields.ioMetaTrader-5-2962FF)
-![MCP](https://shields.ioFastMCP-activo-10B981)
-![Estado](https://shields.ioEstado-en%20desarrollo-F59E0B)
+![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)
+![MetaTrader 5](https://img.shields.io/badge/MetaTrader-5-2962FF)
+![MCP](https://img.shields.io/badge/FastMCP-activo-10B981)
+![Estado](https://img.shields.io/badge/Estado-en%20desarrollo-F59E0B)
 
 Sistema modular de automatización, vigilancia y control contable para operar **XAUUSD** en **MetaTrader 5**, con servidor **FastMCP**, reglas evolutivas en JSON, módulos en `Skills V2` y scripts de arranque para Linux.
 
@@ -36,7 +36,7 @@ Sistema modular de automatización, vigilancia y control contable para operar **
 
 1. Clona el repositorio y entra a la carpeta:
 ```bash
-git clone https://github.com
+git clone https://github.com/francast3-byte/Radar-Oro.git
 cd Radar-Oro
 ```
 2. Crea el entorno virtual e instala dependencias:
