@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.log
+*.bak
+*.bak*
+*.db
+.env
+Contabilidad_Trading/
+respaldo_estable/
+
+config_v2.py
+config_v2.py.bak
+respaldo_estable/
+*.bak
+.env
